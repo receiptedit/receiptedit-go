@@ -1,0 +1,5 @@
+*.test
+*.out
+coverage.*
+/invoice.pdf
+/invoice.xml
